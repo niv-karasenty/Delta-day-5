@@ -1,11 +1,11 @@
 /*------------------------------------------------------
 * Filename: dynamic_scanf.c
-* Description: [Brief description of the program here]
+* Description: built to scan strings securely, without knowing how many characters we want to read
 * Author: Niv Karasenty
 -------------------------------------------------------*/
 #include <stdio.h>
 #include <stdlib.h>
-#include <ctype.h>
+#include "dynamic_scanf.h"
 
 #define MIN_CHAR_VALUE (0)
 #define MAX_CHAR_VALUE (255)
